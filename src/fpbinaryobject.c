@@ -1433,7 +1433,6 @@ FpBinary_ResizeWithCInts(PyObject *value, long int_bits, long frac_bits,
 
     result = forward_call_with_args(value, resize_method_name_str, NULL, kwds);
 
-    Py_DECREF(format_tuple);
     Py_DECREF(kwds);
 
     return result;
@@ -1461,7 +1460,6 @@ FpBinary_ResizeWithFormatInstance(PyObject *value, PyObject *format_instance,
         result =
             forward_call_with_args(value, resize_method_name_str, NULL, kwds);
 
-        Py_DECREF(format_tuple);
         Py_DECREF(kwds);
 
         return result;
